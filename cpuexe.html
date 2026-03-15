@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CPU Execution</title>
+</head>
+<body>
+    <h2><strong> Execution</strong></h2>
+<section id="cpu-execution">
+        <h2>Execution Unit</h2>
+    <div id="exestatus">
+        <!--Executing Process-->
+        <p>Executing Process: 
+            <span id="running-process">P2</span>
+        </p>
+    </div>
+    <!--Progress Bar-->
+    <div id="cpu-progress-container">
+         <div id="cpu-progress-bar">
+         <div id="cpu-progress-fill">
+        </div>
+    </div>
+    </div>
+    <!--Time Remaining-->
+        <p>
+            Time Remaining:
+            <span id="time-remaining">02s</span>
+        </p>
+        <!--CPU Status and info-->
+    <div id="status-info">
+        <p>
+            CPU Status:
+            <span id="cpustatus">Executing</span>
+        </p>
+        <p>
+            Execution Info:
+            <span id="execution-info">Process P2 is executing</span>
+        </p>
+    </div>
+</section>
+<!--CPU details-->
+<section id="cpudetails">
+    <p>
+        Scheduling Algorithm:
+        <span id="algo">FCFS</span>
+    </p>
+    <p>
+        Time Quantum:
+        <span id="TQ">4 ms</span>
+    </p>
+    <p>
+        CPU Mode:
+        <span id="show">User Mode</span>
+    </p>
+</section>
+</body>
+</html>

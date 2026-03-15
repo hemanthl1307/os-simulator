@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scheduling Results</title>
+</head>
+<body>
+    <h1><strong>Gantt Chart & Performance Analysis</strong></h1>
+
+    <!-- Gantt Chart Section -->
+    <section id="gantt-chart-section">
+        <h2>Gantt Chart</h2>
+
+        <!-- Gantt Chart Blocks -->
+        <div id="gantt-chart">
+            <span class="gantt-block" id="gantt-p1">P1</span>
+            <span class="gantt-block" id="gantt-p2">P2</span>
+            <span class="gantt-block" id="gantt-p3">P3</span>
+            <span class="gantt-block" id="gantt-p4">P4</span>
+        </div>
+
+        <!-- Time Line -->
+        <div id="gantt-timeline">
+            <span>0</span>
+            <span>2</span>
+            <span>5</span>
+            <span>7</span>
+            <span>10</span>
+        </div>
+    </section>
+
+    <!-- Process Details Table -->
+    <section id="process-table-section">
+        <h2>Process Details</h2>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Process ID</th>
+                    <th>Arrival Time (AT)</th>
+                    <th>Burst Time (BT)</th>
+                    <th>Completion Time (CT)</th>
+                    <th>Turnaround Time (TAT)</th>
+                    <th>Waiting Time (WT)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>P1</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>0</td>
+                </tr>
+                <tr>
+                    <td>P2</td>
+                    <td>0</td>
+                    <td>3</td>
+                    <td>5</td>
+                    <td>5</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>P3</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>7</td>
+                    <td>7</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>P4</td>
+                    <td>0</td>
+                    <td>3</td>
+                    <td>10</td>
+                    <td>10</td>
+                    <td>7</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Averages and CPU Utilization -->
+    <section id="performance-metrics">
+        <h2>Performance Metrics</h2>
+
+        <p>
+            Average Turnaround Time:
+            <span id="avg-tat">6.0</span>
+        </p>
+
+        <p>
+            Average Waiting Time:
+            <span id="avg-wt">3.5</span>
+        </p>
+
+        <p>
+            CPU Utilization:
+            <span id="cpu-utilization">100%</span>
+        </p>
+    </section>
+
+    <!-- Summary -->
+    <section id="summary">
+        <p>
+            This Gantt chart and performance table represent the final CPU scheduling
+            outcome based on the selected scheduling algorithm.
+        </p>
+    </section>
+
+</body>
+</html>

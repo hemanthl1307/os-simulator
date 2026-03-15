@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ready Queue & Scheduler</title>
+</head>
+<body>
+    <h1><strong> Queue & Scheduler</strong></h1>
+    <div id="main-container">
+        <!--To display the current process(Ready Queue)-->
+    <section id="readyqueue">
+        <h2>Ready Queue</h2>
+       <div id="process">
+            <span id="p1">P1</span>
+            <span id="p2">P2</span>
+            <span id="p3">P3</span>
+            <span id="p4">P4</span>
+        </div>
+    </section>
+    <section id="scheduler">
+        <!--To display the scheduled process-->
+        <h2>Scheduler</h2>
+    <div id="algorithm-selection">
+
+    <label for="algorithm">Scheduling Algorithm</label><br><br>
+
+    <select id="algorithm" name="algorithm">
+        
+        <optgroup label="Non-Preemptive Scheduling">
+            <option value="fcfs">FCFS (First Come First Serve)</option>
+            <option value="sjf">SJF (Shortest Job First)</option>
+            <option value="hrrn">HRRN (Highest Response Ratio Next)</option>
+        </optgroup>
+
+        <optgroup label="Preemptive Scheduling">
+            <option value="rr">Round Robin (RR)</option>
+            <option value="srtf">SRTF (Shortest Remaining Time First)</option>
+            <option value="priority">Priority (Preemptive)</option>
+        </optgroup>
+    </select>
+    <div id="time-quantum-section">
+        <label for="time-quantum">Time Quantum (for Round Robin)</label><br>
+        <input type="number" id="time-quantum" placeholder="Enter time quantum">
+    </div>
+
+</div>
+<div id="scheduler-status">
+    <p><strong>Running Process:</strong> P2</p>
+    <p><strong>Next Process:</strong> P3</p>
+    <p><strong>Status:</strong> Idle</p>
+</div>
+    <div id="buttons">
+        <button>Start</button>
+        <button>Pause</button>
+        <button>Reset</button>
+    </div>
+    </section>
+    </div>
+</body>
+</html>
