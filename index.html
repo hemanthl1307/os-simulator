@@ -1,39 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Process Creation Page</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TimeSlice</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="index.css"/>
 </head>
 <body>
-    <h1><strong>Process Creation</strong></h1>
-    <!--To create a process by user -->
-    <section id="userinput">
-        <div>
-        <form>
-            <div>
-                 <input type="text" Placeholder="Process ID">
-            </div>
-            <div>
-                 <input type="number" placeholder="Burst Time">
-            </div>
-            <div>
-                <input type="number" placeholder="Arrival Time"
-            </div>
-            <div>
-                <input type="number" placeholder="Priority">
-            </div>
-            <div>
-                 <input type="Submit" value="Submit">
-            </div>
-        </form>
-        </div>
-    </section>
-    <!--To display the process-->
-    <section id="displayprocess">
-        <h2>Process Added</h2>
-        <ul>
-        </ul>
-    </section>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="logo">
+      <span class="logo-time">Time</span><span class="logo-slice">Slice</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">Processes</a></li>
+      <li><a href="#">Scheduler</a></li>
+      <li><a href="#">Execution</a></li>
+      <li><a href="#">Result</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+
+    <div class="auth-buttons">
+      <a href="#" class="btn-signin">Sign In</a>
+      <a href="#" class="btn-signup">Sign Up</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== MOBILE MENU ===== -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Processes</a></li>
+      <li><a href="#">Scheduler</a></li>
+      <li><a href="#">Execution</a></li>
+      <li><a href="#">Result</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+    <div class="mobile-auth">
+      <a href="#" class="btn-signin">Sign In</a>
+      <a href="#" class="btn-signup">Sign Up</a>
+    </div>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="hero-tags">
+      <span class="tag">Simulate</span>
+      <span class="tag">Visualize</span>
+      <span class="tag">Learn</span>
+    </div>
+    <h1 class="hero-heading">Visualize CPU Scheduling<br/>
+      <span class="highlight">Observe Algorithms in Action</span>
+    </h1>
+    <p class="hero-sub">
+      Create processes and simulate real CPU scheduling behavior using different scheduling algorithms.<br>
+      Observe how the CPU selects and executes each task<br>View results with clear visualizations and Gantt chart
+    </p>
+    <div class="hero-cta">
+      <a href="#" class="cta-primary">Start Simulation</a>
+    </div>
+  </section>
+
+  <script src="script1.js"></script>
 </body>
 </html>
